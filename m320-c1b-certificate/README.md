@@ -1,5 +1,7 @@
 # M320 — exact two-cell refinement of Feng's C1b witness
 
+**Author and contact:** Filip Majchrzak — SAPIO MORFEUSZ 320, [fmajchrzak@gmail.com](mailto:fmajchrzak@gmail.com).
+
 This is a derivative construction, not a result obtained from scratch. Credit: Kairui Feng (5 December 2026), himself refining J. P. Samar's construction. The original source is pinned in PATCH.json. Use the specified 0-based index changes; the full new vector is defined unambiguously by that source and patch.
 
 For integer heights q, denominator D=10^18 and N=2408448, let C(k)=sum over valid i of q[i](D-q[i+k]). The continuum overlap equals 2 max C(k)/(ND^2), since the overlap interpolates linearly between consecutive grid shifts. The retrieved source had exact mass ND/2. All original correlations were computed using a carry-free base 2^144 integer product (N D^2 < 2^144); the unique maximum T and second maximum U are in PATCH.json. The maximum at k=780144 was also directly summed. Move t=1896385 units from donor i=1571695 to receiver j=1975264. Both new heights satisfy the box constraints and the total mass is unchanged.

@@ -1,0 +1,19 @@
+{
+  "problem": "Erdos minimum overlap C1b / #36",
+  "date": "2026-12-06",
+  "source_author": "Kairui Feng",
+  "source_commit": "74a3f1404629d5185744bf67c9871e7ada2cdcc9",
+  "source_url": "https://raw.githubusercontent.com/kelvinfkr/erdos-min-overlap-certificate/74a3f1404629d5185744bf67c9871e7ada2cdcc9/tao1b-auto8/c1b_n2408448_lp_auto8.i64le.gz",
+  "source_sha256_as_published": "b8a792bd6e99e391babcc16a325b04af752eadc42724ebfec8b1c2a230a90358",
+  "n": 2408448,
+  "denominator": "1000000000000000000",
+  "index_base": 0,
+  "changes": [{"index":1571695,"old":"987142636220737888","delta":"-1896385"},{"index":1975264,"old":"3017515718419046","delta":"1896385"}],
+  "original_max_integer": "458635489014832052367632962861160533638032",
+  "original_second_integer": "458635489014832044782089599503721612600912",
+  "new_max_integer": "458635489014832048682162013820514266447872",
+  "maximizing_lag": 780144,
+  "exact_upper_bound": "2332740727817952721568613758445812309/6125000000000000000000000000000000000",
+  "decimal_ceiling_18dp": "0.380855629031502486",
+  "verification": "All 4816895 original integer correlations by carry-free BigInt product; all updated by exact sparse perturbation; direct original max recomputed. Independent C/GMP verifier provided, tested on synthetic data only in this environment. No third-party acceptance."
+}
